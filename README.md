@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning MERN stack development.<br>I have completed frontend development.<br>I'm currently learning backend development.<br>
+🌱 I’m currently learning MERN stack development.<br> Also currently working with small cap startup SynapseGrid Development Services as a frontend developer.<br> 
 
 
 ## 🌐 Socials:
